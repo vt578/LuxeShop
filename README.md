@@ -198,3 +198,4 @@ Checkout (Demo)
 ---
 Built with passion for web design competitions 🏆
 Production-quality code ready to impress judges!
+"# LuxeShop" 
